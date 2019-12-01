@@ -29,3 +29,38 @@ Nmap is a tool that maps out networks. It attempts to detect hosts on a network 
     Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
     Nmap done: 1 IP address (1 host up) scanned in 30.25 seconds
     ```
+
+2. `nmap -O -Pn -oA scan 10.0.0.0/24`
+    * Run OS detection, skip host discovery, and output to the three major formats with the name 'scan' (`scan.xml`, `scan.gnmap`, `scan.nmap`) with 256 target hosts from `10.0.0.0` to `10.0.0.255`
+    * Example output (truncated):
+    ```
+    $ nmap -O -Pn -oA scan 10.0.0.0/24
+    Starting Nmap 7.70 ( https://nmap.org ) at 2019-12-01 16:33 MST
+    Nmap scan report for 10.0.0.49
+    Host is up (0.0037s latency).
+    Not shown: 999 closed ports
+    PORT   STATE SERVICE
+    22/tcp open  ssh
+    MAC Address: DC:A6:32:03:DF:26 (Unknown)
+    No exact OS matches for host (If you know what OS is running on it, see https://nmap.org/submit/ ).
+    TCP/IP fingerprint:
+    OS:SCAN(V=7.70%E=4%D=12/1%OT=22%CT=1%CU=31705%PV=Y%DS=1%DC=D%G=Y%M=DCA632%T
+    OS:M=5DE44EDC%P=x86_64-apple-darwin18.0.0)SEQ(SP=105%GCD=1%ISR=104%TI=Z%CI=
+    OS:Z%II=I%TS=A)OPS(O1=M5B4ST11NW7%O2=M5B4ST11NW7%O3=M5B4NNT11NW7%O4=M5B4ST1
+    OS:1NW7%O5=M5B4ST11NW7%O6=M5B4ST11)WIN(W1=7120%W2=7120%W3=7120%W4=7120%W5=7
+    OS:120%W6=7120)ECN(R=Y%DF=Y%T=40%W=7210%O=M5B4NNSNW7%CC=Y%Q=)T1(R=Y%DF=Y%T=
+    OS:40%S=O%A=S+%F=AS%RD=0%Q=)T2(R=N)T3(R=N)T4(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R%
+    OS:O=%RD=0%Q=)T5(R=Y%DF=Y%T=40%W=0%S=Z%A=S+%F=AR%O=%RD=0%Q=)T6(R=Y%DF=Y%T=4
+    OS:0%W=0%S=A%A=Z%F=R%O=%RD=0%Q=)T7(R=N)U1(R=Y%DF=N%T=40%IPL=164%UN=0%RIPL=G
+    OS:%RID=G%RIPCK=G%RUCK=G%RUD=G)IE(R=Y%DFI=N%T=40%CD=S)
+
+    Network Distance: 1 hop
+
+    Nmap scan report for 10.0.0.68
+    Host is up (0.017s latency).
+    All 1000 scanned ports on 10.0.0.68 are closed
+    MAC Address: 7C:38:AD:4F:2B:5B (Unknown)
+    Too many fingerprints match this host to give specific OS details
+    Network Distance: 1 hop
+    ...
+    ```
