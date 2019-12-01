@@ -4,5 +4,22 @@ This wiki is a compilation of tools that I have found useful in security audits,
 
 ## Contents
 
-* [Recon](Recon)
+### Reconnaissance
 
+* [Nmap](Nmap)
+* [Gobuster](Gobuster)
+* [DIRB](DIRB)
+
+### Post Exploitation
+
+* [LinEnum](LinEnum)
+* [PowerSploit](PowerSploit)
+
+### Reverse Engineering
+
+* [Ghidra](Ghidra)
+* [GDB](GDB)
+
+### Cryptography
+
+* [Cyber Chef](Cyber Chef)
