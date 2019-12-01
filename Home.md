@@ -8,6 +8,10 @@ This wiki is a compilation of tools that I have found useful in security audits,
 * [Gobuster](Gobuster)
 * [DIRB](DIRB)
 
+### Proxy
+
+* [Burp Suite](Burp_Suite)
+
 ### Post Exploitation
 
 * [LinEnum](LinEnum)
