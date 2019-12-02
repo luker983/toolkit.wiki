@@ -3,9 +3,11 @@
 
 Netcat shells are extremely common, but not very fun. Many of the luxuries that terminal users enjoy today such as tab-completion and shell history are completely absent. However, if the correct tools are installed, it's possible to upgrade a lowly Netcat shell to a full TTY!
 
+Python has a `pty` module that can create a pseudo-terminal with some upgraded features, but still isn't great to work in. The pseudo-terminal can be further upgraded by setting some `stty` options on the host machine.
+
 ## How-To
 
-After getting a basic Netcat shell, follow these instructions to upgrade. Python has a `pty` module that can create a pseudo-terminal with some upgraded features, but still isn't great to work in. The pseudo-terminal can be further upgraded by setting some `stty` options on the host machine.
+After getting a basic Netcat shell, follow these instructions to upgrade:
 
 *In Netcat Shell*
 1. `python -c 'import pty; pty.spawn("/bin/bash")'` 
