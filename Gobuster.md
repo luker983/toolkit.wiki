@@ -9,7 +9,7 @@ See `gobuster help` for detailed documentation.
 
 ### Examples
 
-1. `gobuster dir -u http://example.com -w wordlist.txt` 
+#### 1. `gobuster dir -u http://example.com -w wordlist.txt` 
     * Look for all top-level pages at URL `http://example.com` with names that match an entry in `wordlist.txt`.
     * Example output: 
     ```

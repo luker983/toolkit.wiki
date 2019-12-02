@@ -9,7 +9,7 @@ See `man dirb` for detailed documentation.
 
 ### Examples
 
-1. `dirb http://example.com wordlist.txt` 
+#### 1. `dirb http://example.com wordlist.txt` 
     * Look for all pages recursively starting at at the base URL `http://example.com` with names that match an entry in `wordlist.txt`.
     * Example output (in progress): 
     ```

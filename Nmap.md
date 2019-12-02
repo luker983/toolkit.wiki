@@ -9,7 +9,7 @@ See `man nmap` for detailed documentation.
 
 ### Examples
 
-1. `nmap -sC -sV -p- 10.0.0.1` 
+#### 1. `nmap -sC -sV -p- 10.0.0.1` 
     * Run default scripts and version detection on all ports, with the target host `10.0.0.1`
     * Example output: 
     ```
@@ -32,7 +32,7 @@ See `man nmap` for detailed documentation.
     Nmap done: 1 IP address (1 host up) scanned in 30.25 seconds
     ```
 
-2. `nmap -O -Pn -oA scan 10.0.0.0/24`
+#### 2. `nmap -O -Pn -oA scan 10.0.0.0/24`
     * Run OS detection, skip host discovery, and output to the three major formats with the name 'scan' (`scan.xml`, `scan.gnmap`, `scan.nmap`) with 256 target hosts from `10.0.0.0` to `10.0.0.255`
     * Example output (truncated):
     ```
