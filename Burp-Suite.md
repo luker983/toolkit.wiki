@@ -14,6 +14,7 @@ See https://portswigger.net/burp/documentation for detailed documentation.
 * Go to *Proxy > Intercept* and make sure *Intercept is on* is selected
 * Make an HTTP request and then do what you want with it in Burp
 * Example intercept of a Facebook login request:
+
 ![Burp Intercept](images/burp_intercept.png)
 
 #### 2. Replay
@@ -26,4 +27,5 @@ See https://portswigger.net/burp/documentation for detailed documentation.
 * Go to *Proxy > Options* and scroll down to the *Match and Replace* heading
 * Select *Add* then use regular expressions to make your rule
 * Example match and replace rule for changing Basic Authorization credentials:
+
 ![Burp Match and Replace](images/burp_match_and_replace.png)
