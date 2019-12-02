@@ -4,14 +4,14 @@ This section contains a compilation of tools that I have found useful in securit
 
 ### Reconnaissance
 
-* [Nmap](tools/Nmap)
-* [Gobuster](tools/Gobuster)
-* [DIRB](tools/DIRB)
+* [Nmap](Nmap)
+* [Gobuster](Gobuster)
+* [DIRB](DIRB)
 
 ### Proxy
 
-* [Burp Suite](tools/Burp%20Suite)
-* [mitm_relay](tools/mitm_relay)
+* [Burp Suite](Burp%20Suite)
+* [mitm_relay](mitm_relay)
 
 ### Brute-Force
 
