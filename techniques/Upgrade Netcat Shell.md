@@ -10,13 +10,19 @@ After getting a basic Netcat shell, follow these instructions to upgrade. Python
 *In Netcat Shell*
 1. `python -c 'import pty; pty.spawn("/bin/bash")'` 
 2. Background shell with `Ctrl-Z`
+
 *In Host Shell*
+
 3. `echo $TERM` record output for later
 4. `stty -a` record rows and columns for later
+
 5. `stty raw -echo`
 **NOTE**: Next two commands will not be printed to standard out when you type them
+
 6. `fg`
+
 *In Netcat Shell*
+
 5. `reset`
 6. `export SHELL=bash`
 7. `export TERM=xterm-256color` replace with your value from step 3
