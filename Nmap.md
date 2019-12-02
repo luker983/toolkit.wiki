@@ -1,4 +1,4 @@
-## Description
+## About
 #### Source: https://nmap.org/
 
 Nmap is a tool that maps out networks. It attempts to detect hosts on a network and then fingerprint the operating system, firewall, services, and their versions. It can be used on large networks or on a single host. 
