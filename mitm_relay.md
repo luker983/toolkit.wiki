@@ -1,7 +1,7 @@
 ## About
 #### Source: https://github.com/jrmdev/mitm_relay 
 
-Proxying HTTP is fairly straightforward with Burp, but what about other protocols? mitm_relay wraps non-HTTP protocols in fake HTTP information so it can be proxied through Burp and supports both SSL and STARTTLS. Multiple relays can be set up at the same time and proxying is completely optional
+Proxying HTTP is fairly straightforward with Burp, but what about other protocols? mitm_relay wraps non-HTTP protocols in fake HTTP information so it can be proxied through Burp and supports both SSL and STARTTLS. Multiple relays can be set up at the same time and proxying is completely optional.
 
 ## Usage
 
