@@ -1,6 +1,6 @@
 # [Home](Home)
 
-## [Tools](Tools)
+## Tools
 
 ### Reconnaissance
 * [Nmap](Nmap)
@@ -11,7 +11,7 @@
 * [Burp Suite](Burp%20Suite)
 * [mitm_relay](mitm_relay)
 
-## [Techniques](Techniques)
+## Techniques
 
 ### Shells
 * [Upgrade Netcat Shell](Upgrade%20Netcat%20Shell)
