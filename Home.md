@@ -10,7 +10,7 @@ This wiki is a compilation of tools that I have found useful in security audits,
 
 ### Proxy
 
-* [Burp Suite](Burp_Suite)
+* [Burp Suite](Burp%20Suite)
 
 ### Post Exploitation
 
