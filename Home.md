@@ -1,36 +1,4 @@
-This wiki is a compilation of tools that I have found useful in security audits, competitions and CTFs. Each tool has a brief description, but please read the documentation from the source if you needing more detail. This is intended to be a hub to find and begin using tools quickly, not a guide for each tool. 
+This wiki is meant to be a penetration testing cheatsheet full of tools and techniques that make it easy to find out information quickly. 
 
-## Contents
-
-### Reconnaissance
-
-* [Nmap](Nmap)
-* [Gobuster](Gobuster)
-* [DIRB](DIRB)
-
-### Proxy
-
-* [Burp Suite](Burp%20Suite)
-* [mitm_relay](mitm_relay)
-
-### Brute-Force
-
-* [Hydra](Hydra)
-* [John the Ripper](John%20the%20Ripper)
-* [hashcat](hashcat)
-
-### Post Exploitation
-
-* [LinEnum](LinEnum)
-* [PowerSploit](PowerSploit)
-
-### Reverse Engineering
-
-* [Ghidra](Ghidra)
-* [GDB](GDB)
-* [Luyten](Luyten)
-
-### Cryptography
-
-* [CyberChef](CyberChef)
-* [dCode](dCode)
+## [Tools](tools/Tools.md)
+## [Techniques](techniques/Techniques.md)
