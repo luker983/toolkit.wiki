@@ -5,7 +5,9 @@ Nmap is a tool that maps out networks. It attempts to detect hosts on a network 
 
 ## Usage
 
-### Common Options
+See `man nmap` for detailed documentation.
+
+### Examples
 
 1. `nmap -sC -sV -p- 10.0.0.1` 
     * Run default scripts and version detection on all ports, with the target host `10.0.0.1`
@@ -64,3 +66,14 @@ Nmap is a tool that maps out networks. It attempts to detect hosts on a network 
     Network Distance: 1 hop
     ...
     ```
+
+## Resources
+
+### nmap-bootstrap-xsl
+#### Source: https://github.com/honze-net/nmap-bootstrap-xsl
+
+Looking at raw scan data can be difficult, especially when scanning a large network. Nmap provides a stylesheet option that opens the door for output that is easier to navigate and easier on the eyes. `nmap-bootstrap-xsl` is an Nmap stylesheet that outputs a beautiful HTML file. However, it does sometimes omit important information so be sure to check the raw output when scan data is critical.
+
+#### Usage
+1. Include `--stylesheet https://raw.githubusercontent.com/honze-net/nmap-bootstrap-xsl/master/nmap-bootstrap.xsl` option when running a scan
+2. Convert the XML output from a previous scan by downloading `nmap-boostrap.xsl` and running `xsltproc -o scan.html nmap-bootstrap.xsl scan.xml`
