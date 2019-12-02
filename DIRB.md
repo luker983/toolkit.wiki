@@ -10,28 +10,28 @@ See `man dirb` for detailed documentation.
 ### Examples
 
 #### 1. `dirb http://example.com wordlist.txt` 
-    * Look for all pages recursively starting at at the base URL `http://example.com` with names that match an entry in `wordlist.txt`.
-    * Example output (in progress): 
-    ```
-    $ dirb https://luker983.github.io /usr/share/wordlists/dirb/common.txt
-    -----------------
-    DIRB v2.22    
-    By The Dark Raver
-    -----------------
+* Look for all pages recursively starting at at the base URL `http://example.com` with names that match an entry in `wordlist.txt`.
+* Example output (in progress): 
+```
+$ dirb https://luker983.github.io /usr/share/wordlists/dirb/common.txt
+-----------------
+DIRB v2.22    
+By The Dark Raver
+-----------------
 
-    START_TIME: Sun Dec  1 19:51:46 2019
-    URL_BASE: https://luker983.github.io/
-    WORDLIST_FILES: /usr/share/wordlists/dirb/common.txt
+START_TIME: Sun Dec  1 19:51:46 2019
+URL_BASE: https://luker983.github.io/
+WORDLIST_FILES: /usr/share/wordlists/dirb/common.txt
 
-    -----------------
+-----------------
 
-    GENERATED WORDS: 4612                                                          
+GENERATED WORDS: 4612                                                          
 
-    ---- Scanning URL: https://luker983.github.io/ ----
-    + https://luker983.github.io/404 (CODE:200|SIZE:2765)                                     
-    ==> DIRECTORY: https://luker983.github.io/about/                                          
-    ==> DIRECTORY: https://luker983.github.io/assets/                                         
-    ==> DIRECTORY: https://luker983.github.io/contents/                                       
-    + https://luker983.github.io/feed (CODE:200|SIZE:6767)                                    
-    --> Testing: https://luker983.github.io/idea 
-    ```
+---- Scanning URL: https://luker983.github.io/ ----
++ https://luker983.github.io/404 (CODE:200|SIZE:2765)                                     
+==> DIRECTORY: https://luker983.github.io/about/                                          
+==> DIRECTORY: https://luker983.github.io/assets/                                         
+==> DIRECTORY: https://luker983.github.io/contents/                                       
++ https://luker983.github.io/feed (CODE:200|SIZE:6767)                                    
+--> Testing: https://luker983.github.io/idea 
+```
