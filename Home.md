@@ -11,6 +11,13 @@ This wiki is a compilation of tools that I have found useful in security audits,
 ### Proxy
 
 * [Burp Suite](Burp%20Suite)
+* [mitm_relay](mitm_relay)
+
+### Brute-Force
+
+* [Hydra](Hydra)
+* [John the Ripper](John%20the%20Ripper)
+* [hashcat](hashcat)
 
 ### Post Exploitation
 
