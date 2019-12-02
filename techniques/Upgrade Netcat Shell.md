@@ -17,13 +17,14 @@ After getting a basic Netcat shell, follow these instructions to upgrade. Python
 4. `stty -a` record rows and columns for later
 
 5. `stty raw -echo`
+
 **NOTE**: Next two commands will not be printed to standard out when you type them
 
 6. `fg`
 
 *In Netcat Shell*
 
-5. `reset`
-6. `export SHELL=bash`
-7. `export TERM=xterm-256color` replace with your value from step 3
-8. `stty rows 49 columns 211` replace with your values from step 4
+6. `reset`
+7. `export SHELL=bash`
+8. `export TERM=xterm-256color` replace with your value from step 3
+9. `stty rows 49 columns 211` replace with your values from step 4
