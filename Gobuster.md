@@ -1,7 +1,7 @@
 ## About
 #### Source: https://github.com/OJ/gobuster 
 
-Gobuster is a Go utility for the brute-force discovery of web-based resources. Many web servers accidentally expose pages that are not meant to be seen and could leave the system vulnerable. Gobuster will attempt to find exposed pages based on a provided wordlist to find as many exposed resources as possible. 
+Gobuster is a multithreaded Go utility for the brute-force discovery of web-based resources. Many web servers accidentally expose pages that are not meant to be seen and could leave the system vulnerable. Gobuster will attempt to find exposed pages based on a provided wordlist to find as many exposed resources as possible. 
 
 ## Usage
 
