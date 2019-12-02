@@ -1,6 +1,4 @@
-# Index
-
-## [Home](Home)
+# [Home](Home)
 
 ## [Tools](Tools)
 * [Nmap](Nmap)
