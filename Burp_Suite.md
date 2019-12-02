@@ -11,7 +11,7 @@ See https://portswigger.net/burp/documentation for detailed documentation.
 
 1. Intercept 
     * Tell your browser/system to send data to Burp proxy, default is `localhost:8080`
-    * Go to *Proxy > Intercept* and make sure *Intercept is on* is turned on
+    * Go to *Proxy > Intercept* and make sure *Intercept is on* is selected
     * Make an HTTP request and then do what you want with it in Burp
     * Example intercept of a Facebook login request:
     ![Burp Intercept](images/burp_intercept.png)
