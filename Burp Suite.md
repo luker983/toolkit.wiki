@@ -21,3 +21,9 @@ See https://portswigger.net/burp/documentation for detailed documentation.
     * Right-click on a packet and select *Send to Repeater*
     * Go to *Repeater* tab
     * Edit packet as you wish and select *Go* to replay the packet and observe the response
+
+3. Match and Replace
+    * Go to *Proxy > Options* and scroll down to the *Match and Replace* heading
+    * Select *Add* then use regular expressions to make your rule
+    * Example match and replace rule for changing Basic Authorization credentials:
+    ![Burp Match and Replace](images/burp_match_and_replace.png)
