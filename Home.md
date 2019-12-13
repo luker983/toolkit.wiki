@@ -1,7 +1,7 @@
 This wiki is a cheatsheet full of tools and techniques that have been useful to me in security audits, competitions, and CTFs.
 
 ## Tools
-A compilation of tools with brief descriptions and examples. Please read the documentation from the source if you need more detail. This is intended to be a hub to find and begin using tools quickly, not a guide for each tool.
+A compilation of tools with brief descriptions and examples. Please read the documentation from the source if you need more detail. This is intended to be a hub to find and begin using tools quickly, not as a comprehensive guide for each tool.
 
 ### Reconnaissance
 
