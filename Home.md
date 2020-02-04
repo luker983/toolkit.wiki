@@ -40,7 +40,7 @@ A compilation of tools with brief descriptions and examples. Please read the doc
 Commands and strategies that might make your job a little easier when attempting to escalate privileges, maintain persistence, or enumerate potentially vulnerable systems.
 
 ### Shells
-* [Upgrade Netcat Shell](techniques/Upgrade%20Netcat%20Shell)
+* [Upgrade Netcat Shell](Upgrade%20Netcat%20Shell)
 
 ### SQL Injection
-* [Blind SQL Injection](techniques/Blind%20SQL%20Injection)
+* [Blind SQL Injection](Blind%20SQL%20Injection)
