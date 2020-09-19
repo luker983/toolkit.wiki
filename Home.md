@@ -9,6 +9,10 @@ A compilation of tools with brief descriptions and examples. Please read the doc
 * [Gobuster](Gobuster)
 * [DIRB](DIRB)
 
+### Web
+
+* [Hookbin](Hookbin)
+
 ### Proxy
 
 * [Burp Suite](Burp%20Suite)
@@ -41,6 +45,3 @@ Commands and strategies that might make your job a little easier when attempting
 
 ### Shells
 * [Upgrade Netcat Shell](Upgrade%20Netcat%20Shell)
-
-### SQL Injection
-* [Blind SQL Injection](Blind%20SQL%20Injection)
