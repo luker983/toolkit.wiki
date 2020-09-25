@@ -34,6 +34,7 @@ A compilation of tools with brief descriptions and examples. Please read the doc
 * [Ghidra](Ghidra)
 * [GDB](GDB)
 * [Luyten](Luyten)
+* [ILSpy](https://github.com/icsharpcode/ILSpy)
 
 ### Cryptography
 
