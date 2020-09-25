@@ -1,1 +1,1 @@
-https://github.com/saelo/dnsrebinder
+Go Implementation: https://github.com/saelo/dnsrebinder
