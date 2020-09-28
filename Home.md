@@ -20,7 +20,8 @@ A compilation of tools with brief descriptions and examples. Please read the doc
 
 ### Pwn
 
-* [Pwn Tools](https://github.com/Gallopsled/pwntools-tutorial)
+* [Pwn Tools](https://github.com/Gallopsled/pwntools#readme)
+  - [Tutorial](https://github.com/Gallopsled/pwntools-tutorial)
 
 ### Brute-Force
 
