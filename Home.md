@@ -54,3 +54,6 @@ Commands and strategies that might make your job a little easier when attempting
 
 ### Time Of Check Time Of Use (TOCTOU)
 * [DNS Rebinding](DNS%20Rebinding)
+
+### Language Vulnerabilities
+* [JS Prototype Pollution](https://portswigger.net/daily-swig/prototype-pollution-the-dangerous-and-underrated-vulnerability-impacting-javascript-applications)
