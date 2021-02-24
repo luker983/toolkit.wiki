@@ -28,6 +28,7 @@ A compilation of tools with brief descriptions and examples. Please read the doc
 * [Hydra](Hydra)
 * [John the Ripper](John%20the%20Ripper)
 * [hashcat](hashcat)
+* [Cewl](Cewl)
 
 ### Post Exploitation
 
